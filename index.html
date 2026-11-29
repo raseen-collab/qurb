@@ -716,7 +716,7 @@ input,textarea{caret-color:var(--green)}
         </div>
         <div class="alt">
           <a class="btn btn-y" href="https://qurb-app.vercel.app/signup">أنشئ حسابك وجرّب اللوحة</a>
-          <a class="lnk" id="tgLink" href="https://t.me/qurb_sa">راسلني على تيليجرام</a>
+          <a class="lnk" id="waLink" href="https://wa.me/966538590030" target="_blank" rel="noopener">راسلني على واتساب</a>
           <a class="lnk" href="guide.html">اقرأ دليل التجهيز</a>
         </div>
       </div>
@@ -768,7 +768,7 @@ input,textarea{caret-color:var(--green)}
         <li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">الشروط والأحكام</a></li><li>وثيقة عمل حر رقم FL-695007689</li>
       </ul></div>
       <div><h3>تواصل معي</h3><ul>
-        <li><a id="tgFoot" href="https://t.me/qurb_sa">تيليجرام</a></li><li>أرد بنفسي من 4 العصر إلى 11 مساءً، كل أيام الأسبوع.</li>
+        <li><a href="https://wa.me/966538590030" target="_blank" rel="noopener">واتساب: <span dir="ltr">0538590030</span></a></li><li><a id="tgFoot" href="https://t.me/+966538590030" target="_blank" rel="noopener">تيليجرام: <span dir="ltr">0538590030</span></a></li><li>أرد بنفسي من 4 العصر إلى 11 مساءً، كل أيام الأسبوع.</li>
       </ul></div>
     </div>
     <p class="end">© 2026 قُرب، إبراهيم. صُنع في السعودية.</p>
@@ -786,7 +786,7 @@ input,textarea{caret-color:var(--green)}
   'use strict';
   /* المتصفحات المؤتمتة (لقطات الفحص) ترى الحالة المستقرة بلا حركة دخول */
   if (!navigator.webdriver) document.documentElement.classList.add('js');
-  var TELEGRAM = 'qurb_sa';
+  var TELEGRAM = '+966538590030';
   ['tgFoot','tgLink'].forEach(function(id){ var e = document.getElementById(id); if (e) e.href = 'https://t.me/' + TELEGRAM; });
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function fmt(n){ return n.toLocaleString('en-US'); }
@@ -954,9 +954,9 @@ input,textarea{caret-color:var(--green)}
       .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok: r.ok, j: j }; }); })
       .then(function(res){
         if (res.ok && res.j.ok) { f.reset(); say('وصلني طلبك. أتواصل معك خلال يوم إن شاء الله.', 'ok'); }
-        else say('تعذّر الإرسال. راسلني على تيليجرام وأرد عليك.', 'err');
+        else say('تعذّر الإرسال. راسلني على واتساب 0538590030 وأرد عليك.', 'err');
       })
-      .catch(function(){ say('تعذّر الاتصال. راسلني على تيليجرام وأرد عليك.', 'err'); })
+      .catch(function(){ say('تعذّر الاتصال. راسلني على واتساب 0538590030 وأرد عليك.', 'err'); })
       .then(function(){ btn.disabled = false; });
     });
   })();
