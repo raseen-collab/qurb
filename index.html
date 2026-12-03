@@ -149,8 +149,9 @@ input,textarea{caret-color:var(--green)}
 
 /* ── بطاقة السعر: الذرّة ── */
 .tag{--drop:34px;position:relative;background:var(--paper);color:var(--ink);border-radius:10px;box-shadow:var(--shadow);margin-top:var(--drop);transform-origin:50% calc(var(--drop) * -1)}
-.tag::before{content:"";position:absolute;bottom:100%;left:50%;width:42px;height:calc(var(--drop) + 16px);margin-left:-21px;margin-bottom:-16px;border-radius:5px 5px 9px 9px;
-  background:#F6F8F5;border:1.5px solid rgba(13,20,17,.5);box-shadow:0 4px 6px -4px rgba(13,20,17,.4);z-index:2;pointer-events:none}
+/* مشبك ورق يمسك البطاقة من أعلاها: نصفه فوق الحافة ونصفه على الوجه */
+.tag::before{content:"";position:absolute;bottom:calc(100% - 30px);left:50%;width:26px;height:66px;margin-left:-13px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 66'%3E%3Cpath d='M17 20V52a5 5 0 0 1-10 0V9a7 7 0 0 1 14 0v38' fill='none' stroke='%2346524C' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M17 20V52a5 5 0 0 1-10 0V9a7 7 0 0 1 14 0v38' fill='none' stroke='%23C9D1CC' stroke-width='.9' stroke-linecap='round' transform='translate(-.7 -.6)'/%3E%3C/svg%3E") no-repeat center/contain;filter:drop-shadow(0 2px 1.5px rgba(13,20,17,.28));z-index:2;pointer-events:none}
 .tag-in{padding:30px 26px 22px}
 .tag-y{background:var(--yellow)}
 .tag-g{background:var(--green);color:#fff}
@@ -231,6 +232,7 @@ input,textarea{caret-color:var(--green)}
 .facts .tag{--drop:30px}
 .f1{grid-column:span 5}.f2{grid-column:span 4}.f3{grid-column:span 3}.f4{grid-column:span 5}.f6{grid-column:span 7}.f5{grid-column:1/-1}
 .fact .n{font-size:6rem}
+.fact .n.w{font-family:"Alexandria",sans-serif;direction:rtl;font-size:3.6rem;line-height:1.15;letter-spacing:-.01em}
 .fact .u{font-size:17px;font-weight:800;line-height:1.5;margin-top:8px}
 .fact p{margin-top:8px;font-size:15px;color:var(--ink-2);max-width:62ch}
 .f5 .tag-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px;align-items:center}
@@ -531,11 +533,11 @@ input,textarea{caret-color:var(--green)}
     <h2 class="d h2">خمسة أرقام تفرق قُرب عن غيره</h2>
     <p class="lead">سؤال «وش يفرقكم؟» سمعته من أصحاب محلات قبلك. هذي الإجابة بالأرقام، لا بالشعارات.</p>
     <div class="facts">
-      <div class="tag fact f1"><div class="tag-in"><b class="n">0</b><div class="u">تطبيق يحمّله عميلك</div><p>البطاقة تسكن محفظة جواله بين بطاقة مدى وتذاكره، وتحمل اسم محلك وشعارك أنت، لا هوية قُرب.</p></div></div>
-      <div class="tag fact f2"><div class="tag-in"><b class="n">4</b><div class="u">أرقام يكتبها موظفك</div><p>يبحث بآخر أرقام جوال العميل. ما فيه باركود يُمسح عند الدفع ولا كاميرا تفشل في الشمس.</p></div></div>
-      <div class="tag tag-y fact f3"><div class="tag-in"><b class="n">0</b><div class="u">ريال على كل رسالة</div><p>الإشعار يظهر على شاشة القفل بلا رسائل مدفوعة، مهما أرسلت.</p></div></div>
-      <div class="tag fact f4"><div class="tag-in"><b class="n">1</b><div class="u">ضغطة تفصل كل أجهزة الكاشير</div><p>شاشة الكاشير تسجّل الزيارات فقط، بلا وصول لبيانات عملائك ولا إعداداتك. وإن ترك موظف العمل، تفصلها من لوحتك.</p></div></div>
-      <div class="tag fact f6"><div class="tag-in"><b class="n">0</b><div class="u">محل ثانٍ يرى بيانات عملائك</div><p>الأسماء والأرقام وسجل الزيارات لا تُباع ولا تُشارك مع أي محل آخر ولا تُستخدم في تدريب أي نظام. التفاصيل كاملة في <a href="privacy.html">سياسة الخصوصية</a>.</p></div></div>
+      <div class="tag fact f1"><div class="tag-in"><b class="n w">صفر</b><div class="u">تطبيق يحمّله عميلك</div><p>البطاقة تسكن محفظة جواله بين بطاقة مدى وتذاكره، وتحمل اسم محلك وشعارك أنت، لا هوية قُرب.</p></div></div>
+      <div class="tag fact f2"><div class="tag-in"><b class="n w">أربعة</b><div class="u">أرقام يكتبها موظفك</div><p>يبحث بآخر أرقام جوال العميل. ما فيه باركود يُمسح عند الدفع ولا كاميرا تفشل في الشمس.</p></div></div>
+      <div class="tag tag-y fact f3"><div class="tag-in"><b class="n w">صفر</b><div class="u">ريال على كل رسالة</div><p>الإشعار يظهر على شاشة القفل بلا رسائل مدفوعة، مهما أرسلت.</p></div></div>
+      <div class="tag fact f4"><div class="tag-in"><b class="n w">واحدة</b><div class="u">ضغطة تفصل كل أجهزة الكاشير</div><p>شاشة الكاشير تسجّل الزيارات فقط، بلا وصول لبيانات عملائك ولا إعداداتك. وإن ترك موظف العمل، تفصلها من لوحتك.</p></div></div>
+      <div class="tag fact f6"><div class="tag-in"><b class="n w">صفر</b><div class="u">محل ثانٍ يرى بيانات عملائك</div><p>الأسماء والأرقام وسجل الزيارات لا تُباع ولا تُشارك مع أي محل آخر ولا تُستخدم في تدريب أي نظام. التفاصيل كاملة في <a href="privacy.html">سياسة الخصوصية</a>.</p></div></div>
       <div class="tag tag-y fact f5"><div class="tag-in">
         <div><h3 class="d">نعرض لك من حذف بطاقتك</h3><p>رقم صريح في لوحتك: كم بطاقة حيّة وكم حُذفت. إذا ارتفع الحذف بعد رسالة، فرسالتك أزعجت الناس. نضعه أمامك ولا نخفيه، لأنه يخصّك.</p></div>
         <div class="gone" aria-label="مثال توضيحي لعدّاد البطاقات"><div><span>بطاقات حيّة (مثال)</span><b class="n">128</b></div><div><span>بطاقات حُذفت (مثال)</span><b class="n">6</b></div></div>
@@ -716,24 +718,24 @@ input,textarea{caret-color:var(--green)}
         </div>
         <div class="alt">
           <a class="btn btn-y" href="https://app.qurbcard.com/signup">أنشئ حسابك وجرّب اللوحة</a>
-          <a class="lnk" id="waLink" href="https://wa.me/966538590030" target="_blank" rel="noopener">راسلني على واتساب</a>
+          <a class="lnk" id="waLink" href="https://wa.me/966538590030" target="_blank" rel="noopener">راسلنا على واتساب</a>
           <a class="lnk" href="guide.html">اقرأ دليل التجهيز</a>
         </div>
       </div>
       <form class="tag form" id="leadForm" novalidate>
         <div class="tag-in">
-          <h3 class="d">أو اترك بياناتك وأتواصل معك</h3>
+          <h3 class="d">أو اترك بياناتك ونتواصل معك</h3>
           <div class="fld"><label for="ld-name">اسمك</label><div class="box"><input id="ld-name" name="name" autocomplete="name" required></div></div>
           <div class="fld"><label for="ld-phone">رقم جوالك</label><div class="box"><input class="ltr" id="ld-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="05XXXXXXXX" required></div></div>
           <div class="two">
             <div class="fld"><label for="ld-type">نوع المحل</label><div class="box"><input id="ld-type" name="shop_type" placeholder="مقهى، مغسلة…"></div></div>
             <div class="fld"><label for="ld-city">المدينة</label><div class="box"><input id="ld-city" name="city"></div></div>
           </div>
-          <div class="fld"><label for="ld-note">شيء تحب أعرفه؟ (اختياري)</label><div class="box"><input id="ld-note" name="note"></div></div>
+          <div class="fld"><label for="ld-note">شيء تحب نعرفه؟ (اختياري)</label><div class="box"><input id="ld-note" name="note"></div></div>
           <div class="hp" aria-hidden="true"><label for="ld-website">اترك هذا الحقل فارغًا</label><input id="ld-website" name="website" tabindex="-1" autocomplete="off"></div>
           <button class="btn btn-k" id="ld-send" style="width:100%;margin-top:16px">أرسل بياناتي</button>
           <p class="lead-msg" id="ld-msg" role="status"></p>
-          <p class="priv">رقمك يصلني أنا فقط، ولا يُشارك مع أي جهة.</p>
+          <p class="priv">رقمك يصلنا نحن فقط، ولا يُشارك مع أي جهة.</p>
         </div>
       </form>
     </div>
@@ -767,8 +769,8 @@ input,textarea{caret-color:var(--green)}
       <div><h3>الثقة</h3><ul>
         <li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">الشروط والأحكام</a></li><li>وثيقة عمل حر رقم FL-695007689</li>
       </ul></div>
-      <div><h3>تواصل معي</h3><ul>
-        <li><a href="https://wa.me/966538590030" target="_blank" rel="noopener">واتساب: <span dir="ltr">0538590030</span></a></li><li><a href="mailto:qurbcard@gmail.com" dir="ltr">qurbcard@gmail.com</a></li><li>أرد بنفسي من 4 العصر إلى 11 مساءً، كل أيام الأسبوع.</li>
+      <div><h3>خدمة العملاء</h3><ul>
+        <li><a href="https://wa.me/966538590030" target="_blank" rel="noopener">واتساب: <span dir="ltr">0538590030</span></a></li><li><a href="mailto:qurbcard@gmail.com" dir="ltr">qurbcard@gmail.com</a></li><li>على مدار 24 ساعة، 7 أيام في الأسبوع.</li>
       </ul></div>
     </div>
     <p class="end">© 2026 قُرب، إبراهيم. صُنع في السعودية.</p>
@@ -969,10 +971,10 @@ input,textarea{caret-color:var(--green)}
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) })
       .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok: r.ok, j: j }; }); })
       .then(function(res){
-        if (res.ok && res.j.ok) { mailLead(lead); f.reset(); say('وصلني طلبك. أتواصل معك خلال يوم إن شاء الله.', 'ok'); }
-        else say('تعذّر الإرسال. راسلني على واتساب 0538590030 وأرد عليك.', 'err');
+        if (res.ok && res.j.ok) { mailLead(lead); f.reset(); say('وصلنا طلبك. نتواصل معك خلال يوم إن شاء الله.', 'ok'); }
+        else say('تعذّر الإرسال. راسلنا على واتساب 0538590030 ونرد عليك.', 'err');
       })
-      .catch(function(){ say('تعذّر الاتصال. راسلني على واتساب 0538590030 وأرد عليك.', 'err'); })
+      .catch(function(){ say('تعذّر الاتصال. راسلنا على واتساب 0538590030 ونرد عليك.', 'err'); })
       .then(function(){ btn.disabled = false; });
     });
   })();
