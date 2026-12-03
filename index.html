@@ -149,9 +149,10 @@ input,textarea{caret-color:var(--green)}
 
 /* ── بطاقة السعر: الذرّة ── */
 .tag{--drop:34px;position:relative;background:var(--paper);color:var(--ink);border-radius:10px;box-shadow:var(--shadow);margin-top:var(--drop);transform-origin:50% calc(var(--drop) * -1)}
-/* مشبك ورق يمسك البطاقة من أعلاها: نصفه فوق الحافة ونصفه على الوجه */
-.tag::before{content:"";position:absolute;bottom:calc(100% - 30px);left:50%;width:26px;height:66px;margin-left:-13px;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 66'%3E%3Cpath d='M17 20V52a5 5 0 0 1-10 0V9a7 7 0 0 1 14 0v38' fill='none' stroke='%2346524C' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M17 20V52a5 5 0 0 1-10 0V9a7 7 0 0 1 14 0v38' fill='none' stroke='%23C9D1CC' stroke-width='.9' stroke-linecap='round' transform='translate(-.7 -.6)'/%3E%3C/svg%3E") no-repeat center/contain;filter:drop-shadow(0 2px 1.5px rgba(13,20,17,.28));z-index:2;pointer-events:none}
+/* سلك حلزوني مثل دفتر السلك: حلقات على الحافة العليا تدخل في ثقوب البطاقة */
+.tag::before{content:"";position:absolute;bottom:calc(100% - 20px);left:22px;right:22px;height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 34'%3E%3Cellipse cx='11' cy='26' rx='3.6' ry='3.2' fill='%23C9CFCB'/%3E%3Cellipse cx='11' cy='26' rx='2.6' ry='2.3' fill='%23283029'/%3E%3Cpath d='M8.4 26.5V9.5a2.6 2.6 0 0 1 5.2 0V26' fill='none' stroke='%2315191A' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M9.6 25V10a1.4 1.4 0 0 1 1.6-1.4' fill='none' stroke='%23F2F4F2' stroke-opacity='.55' stroke-width='.8' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x left center/22px 34px;background-repeat:space no-repeat;
+  filter:drop-shadow(0 1.5px 1px rgba(13,20,17,.3));z-index:2;pointer-events:none}
 .tag-in{padding:30px 26px 22px}
 .tag-y{background:var(--yellow)}
 .tag-g{background:var(--green);color:#fff}
